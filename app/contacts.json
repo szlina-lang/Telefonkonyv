@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Kovács Anna",
+    "phoneNumber": [
+      "+36 30 123 4567"
+    ],
+    "address": "Andrássy út 24., 1061 Budapest",
+    "id": "550e8400-e29b-41d4-a716-446655440001"
+  },
+  {
+    "name": "Nagy Bence",
+    "phoneNumber": [
+      "+36 20 987 6543",
+      "+36 70 444 1122"
+    ],
+    "address": "Móricz Zsigmond körtér 6., 1117 Budapest",
+    "id": "550e8400-e29b-41d4-a716-446655440002"
+  },
+  {
+    "name": "Szabó Eszter",
+    "phoneNumber": [
+      "+36 30 777 8899"
+    ],
+    "address": "Váci út 19., 1134 Budapest",
+    "id": "550e8400-e29b-41d4-a716-446655440003"
+  }
+]
