@@ -1,7 +1,7 @@
 package org.example;
 
+import java.util.ArrayList;
 import java.util.List;
-import java.util.UUID;
 
 public class Contact {
 	private final String name;
@@ -11,13 +11,9 @@ public class Contact {
 
   public Contact(String name, List<String> phoneNumber, String address, String id) {
     this.name = name;
-    this.phoneNumber = phoneNumber;
+    this.phoneNumber = new ArrayList<>(phoneNumber);
     this.address = address;
     this.id = id;
-  }
-
-  public Contact(String name, List<String> phoneNumber, String address) {
-    this(name, phoneNumber, address, UUID.randomUUID().toString());
   }
 
   public String getName() {
@@ -34,5 +30,10 @@ public class Contact {
 
   public String getId() {
     return id;
+  }
+
+  @Override
+  public String toString() {
+    return "name: " + name + ", phoneNumber: " + phoneNumber.toString() + ", address: " + address + ", id: " + id;
   }
 }

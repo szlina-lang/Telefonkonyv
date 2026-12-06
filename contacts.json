@@ -1,0 +1,26 @@
+[ {
+  "name" : "Kovács Anna",
+  "phoneNumber" : [ "+36 30 123 4567" ],
+  "address" : "Andrássy út 24., 1061 Budapest",
+  "id" : "550e8400-e29b-41d4-a716-446655440001"
+}, {
+  "name" : "Nagy Bence",
+  "phoneNumber" : [ "+36 20 987 6543", "+36 70 444 1122" ],
+  "address" : "Móricz Zsigmond körtér 6., 1117 Budapest",
+  "id" : "550e8400-e29b-41d4-a716-446655440002"
+}, {
+  "name" : "Szabó Eszter",
+  "phoneNumber" : [ "+36 30 777 8899" ],
+  "address" : "Váci út 19., 1134 Budapest",
+  "id" : "550e8400-e29b-41d4-a716-446655440003"
+}, {
+  "name" : "Test User",
+  "phoneNumber" : [ "+123", "+234", "+456", "+567" ],
+  "address" : "Test",
+  "id" : "5e33450c-ed95-4c05-a220-60f499fa982d"
+}, {
+  "name" : "Test2",
+  "phoneNumber" : [ "+789", "+901" ],
+  "address" : "Test",
+  "id" : "005bb415-18e0-42b2-be12-9212a321eb3f"
+} ]

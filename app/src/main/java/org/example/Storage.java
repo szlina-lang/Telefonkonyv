@@ -22,7 +22,7 @@ public class Storage {
     }
   }
 
-  public  static List<Contact> load() {
+  public static List<Contact> load() {
     try {
       if (Files.notExists(file) || Files.size(file) == 0) {
         return List.of();
